@@ -73,6 +73,13 @@
 
 <br>
 
+### 🎯 My skill set
+[https://sven-seyfert.de/skill-circle/](https://sven-seyfert.de/skill-circle/)
+
+    Experience that creates circles ⭕
+
+<br>
+
 ### 🗺 My publications
 
 [![publication-overview](https://github.com/user-attachments/assets/d9d191ba-d0fe-4f03-8fd6-0c6424e08d54)](https://sven-seyfert.github.io/publication-overview/)
